@@ -1,0 +1,55 @@
+@use './_index' as ui;
+
+@use './base/reset';
+@use './base/base';
+@use './base/theme-dark';
+
+@use './layout/layout';
+@use './layout/header';
+@use './layout/sidenav';
+@use './layout/main';
+@use './layout/footer';
+@use './layout/responsive';
+
+@use './components/news-card';
+@use './components/media';
+@use './components/contact-form';
+@use './components/employee-card';
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+
+  &__label {
+    color: var(--fg-muted);
+    font-size: .9rem;
+  }
+
+  &__btn {
+    min-height: 44px;
+    padding: .65rem 1.15rem;
+    border: 1px solid var(--brand);
+    border-radius: var(--radius-2);
+    background: var(--brand);
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: var(--shadow-1);
+    transition: background .2s ease, border-color .2s ease, transform .1s ease;
+
+    &:hover { background: var(--brand-600); border-color: var(--brand-600); }
+    &:active { transform: translateY(1px); }
+
+    &:focus-visible {
+      outline: 3px solid #{ui.$brand-100};
+      outline-offset: 3px;
+    }
+
+    &[aria-pressed='true'] {
+      background: var(--surface);
+      color: var(--brand);
+    }
+  }
+}
