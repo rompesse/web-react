@@ -19,7 +19,7 @@ export default function Home() {
                 <h2 style={{margin: 0}}>Головна</h2>
 
                 <Toggle pressed={compact} onToggle={setCompact} onLabel="Compact: увімкнено"
-                    offLabel="Compact: вимкнено"/>
+                        offLabel="Compact: вимкнено"/>
             </div>
 
             <CardGrid items={NEWS} compact={compact}/>
